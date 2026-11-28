@@ -3,6 +3,9 @@ BINDIR  = $(PREFIX)/bin
 LIBDIR  = $(PREFIX)/lib
 DESTDIR =
 
+
+.PHONY clean
+
 # Portable macros using shell variables
 INSTALL_BIN = mkdir -p "$(DESTDIR)$(BINDIR)" && \
               find "$$_src" -type f -perm -111 -exec install -m 0755 {} "$(DESTDIR)$(BINDIR)"/ \;
