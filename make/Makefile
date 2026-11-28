@@ -1,7 +1,7 @@
 PKG_NAME    := myapp
 VERSION     := 1.0.0
 ARCH        := all
-BUILD_DIR   := build/pkg
+BUILD_DIR   := build/$(PKG_NAME)
 DEB_FILE    := build/$(PKG_NAME)_$(VERSION)_$(ARCH).deb
 
 .PHONY: all deb clean
