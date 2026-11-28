@@ -1,1 +1,0 @@
-INSTALL_EXECS = mkdir -p "$$_dst" && find "$$_src" -type f -perm -111 -exec install -m 0755 {} "$$_dst"/ \;
