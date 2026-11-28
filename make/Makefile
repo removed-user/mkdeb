@@ -11,10 +11,10 @@ all: deb
 # Build the .deb package
 deb: $(DEB_FILE)
 
-$(DEB_FILE): src/myapp.sh packaging/control
+$(DEB_FILE): packaging/control
 	@mkdir -p $(BUILD_DIR)/DEBIAN
 	@mkdir -p $(BUILD_DIR)/usr/local/bin
-	# Copy metadata and binaries into the staging directory
+# Copy metadata and binaries into the staging directory
 	install -m 0644 packaging/control $(BUILD_DIR)/DEBIAN/control
 	install -m 0755 src/myapp.sh $(BUILD_DIR)/usr/local/bin/$(PKG_NAME)
 	# Set root ownership on files inside the archive and build
